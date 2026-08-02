@@ -1,0 +1,52 @@
+# Python caches and tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local environments
+.venv/
+venv/
+env/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Secrets and local environment configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# WiSARD is too large for GitHub; keep only its instructions file
+datasets/**
+!datasets/
+!datasets/README.md
+
+# Generated runtime artifacts
+artifacts/
+experiment/outputs/
+experiment/runs/
+experiment/videos/
+experiment/datasets/
+runs/
+videos/
+
+# Model weights and exported model binaries
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+
+# Notebook working files
+.ipynb_checkpoints/
+
+# Local assessment/submission files
+Assignment-3-PartB-YourName-YourID.txt
